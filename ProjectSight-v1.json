@@ -63736,7 +63736,8 @@
               "Details",
               "Comment",
               "Resolution",
-              "KeyLinks"
+              "KeyLinks",
+              "PartialResolution"
             ],
             "type": "string",
             "nullable": true
